@@ -35,7 +35,8 @@ class shafiAdmin(admin.ModelAdmin):
 
 ```
 # OUTPUT
-![alt text](<../../Screenshot (16).png>)
+
+<img width="1920" height="1080" alt="Screenshot (16)" src="https://github.com/user-attachments/assets/de78220f-d34f-4858-a352-6fc4563bdf3c" />
 
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
