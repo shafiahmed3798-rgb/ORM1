@@ -17,8 +17,25 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 cars
 
 # PROGRAM
+```
+from django.db import models
+from django.contrib import admin
+
+class shafi(models.Model):
+    order_no = models.IntegerField()
+    name = models.CharField(max_length=20)
+    mobile_number = models.IntegerField()
+    date = models.DateField()
+    delivery_address = models.CharField(max_length=100)
+    email = models.EmailField()
+    payment_method = models.CharField(max_length=20)
+
+class shafiAdmin(admin.ModelAdmin):
+    list_display = ['order_no', 'name', 'mobile_number', 'date', 'delivery_address', 'email', 'payment_method']
+
+```
 # OUTPUT
-Include the screenshot of your admin page.
+![alt text](<../../Screenshot (16).png>)
 
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
